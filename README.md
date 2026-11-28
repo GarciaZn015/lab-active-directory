@@ -2,7 +2,7 @@
 
 Laboratório prático de infraestrutura Windows montado em máquinas virtuais para treinar as rotinas de **Suporte Técnico N1 / Help Desk**: Active Directory, DNS, DHCP, GPO, permissões NTFS, automação com PowerShell e troubleshooting.
 
-**Autor:** Matheus Garcia — Engenheiro da Computação, pós-graduando em Cybersecurity · [LinkedIn](https://linkedin.com/in/matheus-garcia29)
+**Autor:** Matheus Garcia — Engenheiro da Computação, pós-graduado em Cybersecurity · [LinkedIn](https://linkedin.com/in/matheus-garcia29)
 
 ---
 
